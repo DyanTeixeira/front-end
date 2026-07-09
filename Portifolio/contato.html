@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio pessoal de Dyan Gabriel com projetos, informações profissionais e contato.">
+    <meta name="keywords" content="portfólio, desenvolvedor, front-end, HTML, CSS, JavaScript">
+    <meta name="author" content="Dyan Gabriel">
+    <title>Contato | Portfólio Dyan Gabriel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../Css/contato.css">
+   
+</head>
+
+<body>
+
+    <div class="cyber-background"></div>
+    
+    <header>
+        <nav>
+            <ul>
+                <li><a href="home.html">Início</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="sobre.html">Sobre Mim</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+
+        <section class="contato-container">
+
+            <div class="contato-card">
+        <h2>ENTRAR EM CONTATO</h2>
+        <p class="contato-subtitle">Preencha os campos abaixo e entraremos em contato em breve.</p>
+            <form action="#">
+                <div class="input-group">
+                    <div class="label-row">
+                        <label for="nome">Nome</label>
+                    </div>
+                    <div class="input-wrapper">
+                        <i class="fa-regular fa-user icon"></i>
+                        <input type="text" id="nome" placeholder="Digite seu nome" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="label-row">
+                        <label for="email">E-mail</label>
+                    </div>
+                    <div class="input-wrapper">
+                        <i class="fa-regular fa-envelope icon"></i>
+                        <input type="email" id="email" placeholder="Digite seu e-mail" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="label-row">
+                        <label for="telefone">Telefone</label>
+                    </div>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-phone icon"></i>
+                        <div class="phone-prefix">+55</div>
+                        <input type="tel" id="telefone" placeholder="(00) 00000-0000" class="phone-input" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="label-row">
+                        <label for="mensagem">Mensagem</label>
+                    </div>
+                    <div class="input-wrapper align-top">
+                        <i class="fa-regular fa-comment-dots icon"></i>
+                        <textarea id="mensagem" placeholder="Digite sua mensagem" rows="2" required></textarea>
+                    </div>
+                    <div class="char-count">0/500</div>
+                </div>
+
+                <button type="submit" class="btn-enviar">
+                    <i class="fa-regular fa-paper-plane"></i> Enviar Mensagem
+                </button>
+                <div id="popup" class="popup">
+
+    <div class="popup-card">
+
+        <div class="popup-icon">
+            <i class="fa-solid fa-check"></i>
+        </div>
+
+        <h2>Mensagem enviada!</h2>
+
+        <p id="popup-text">
+            Entraremos em contato em breve.
+        </p>
+
+        <button class="popup-btn" onclick="fecharPopup()">
+            OK
+        </button>
+
+    </div>
+
+</div>
+            </form>
+        </section>
+
+        <footer>
+            © 2026 - Dyan Gabriel
+        </footer>
+    </main>
+   
+<script src="../js/contato.js" ></script>
+</body>
+</html>

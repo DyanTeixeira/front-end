@@ -1,0 +1,460 @@
+:root{
+
+    --bg-dark:#0a0f18;
+    --bg-panel:#111a24;
+
+    --text-main:#ffffff;
+    --text-muted:#9aa6b2;
+
+    --cyan:#00e5ff;
+    
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+      background-color: var(--bg-dark);
+            /* Gradiente radial para simular o brilho de fundo */
+            background-image: radial-gradient(circle at center, #1a2536 0%, var(--bg-dark) 60%);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+}
+.cyber-background{
+
+    position:fixed;
+
+    inset:0;
+
+    background:url("../imagens/fundo-futurista-de-pontos-e-linhas-com-uma-onda-dinamica-big-data-fundo-abstrato-3d-renderizacao-4k_697329-691.avif");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    opacity:.18;
+
+    z-index:-1;
+
+}
+
+/* MENU */
+
+header{
+    display:flex;
+    justify-content:center;
+
+}
+section{
+    padding: 10px;
+}
+
+nav {    
+            
+            background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.05) 20%,
+        rgba(255,255,255,.05) 80%,
+        transparent
+    );
+    padding:10px 40px;
+    border-top:1px solid rgba(255,255,255,.1);
+    border-bottom:1px solid rgba(255,255,255,.1);
+    clip-path:polygon(
+        20px) 0,
+        calc(100% - 20px) 0,
+        100% 100%,
+        0 100%v
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        nav a.active, nav a:hover {
+            color: var(--cyan);
+            text-shadow: 0 0 8px var(--cyan);
+        }
+
+        nav a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--cyan);
+            box-shadow: 0 0 10px var(--cyan);
+        }
+
+/* TÍTULO */
+.main-title{
+    text-align: center;
+    font-family:'Rajdhani',sans-serif;
+    font-size:3rem;
+    color:var(--cyan);
+    text-shadow:0 0 12px rgba(0,229,255,.6);
+    letter-spacing:1px;
+    
+}
+.subtitle{
+    text-align: center;
+    font-size:1.05rem;
+    color:var(--text-muted);
+    font-weight:400;
+    
+    line-height:1.6;
+    
+}
+
+/* CARD */
+
+
+
+/* O "cartão" do formulário com efeito glass/sombra */
+/* Container que centraliza o card na tela */
+.contato-container {
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    margin: auto;
+  
+}
+
+/* O "Cartão" do formulário com brilho (Ajustado para não esticar) */
+.contato-card {
+    background: linear-gradient(145deg, #1e2532, #141923);
+    border: 1px solid #00d2ff;
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 500px; /* Isso impede que ele fique esticado */
+    box-shadow: 0 0 25px rgba(0, 210, 255, 0.2);
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Títulos */
+.contato-card h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    color: var(--cyan);
+}
+
+.contato-subtitle {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+/* Grupos de Input */
+.input-group {
+    margin-bottom: 10px;
+}
+
+.label-row {
+    margin-bottom: 8px;
+    padding-left: 35px; /* Alinha a label com o input, pulando o ícone */
+}
+
+.input-group label {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+/* Estrutura do Input com Ícone */
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.input-wrapper.align-top {
+    align-items: flex-start;
+}
+
+/* Ícones ao lado dos campos */
+.icon {
+    font-size: 20px;
+    color: #00d2ff;
+    width: 20px;
+    text-align: center;
+    margin-top: 10px; /* Alinha melhor com a altura do input */
+}
+
+.input-wrapper.align-top .icon {
+    margin-top: 15px; /* Alinha o ícone da textarea no topo */
+}
+
+/* Inputs e Textarea */
+/* Inputs e Textarea */
+/* Inputs e Textarea */
+.input-wrapper input,
+.input-wrapper textarea {
+    flex: 1;
+    padding:12px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: var(--bg-panel);
+    color: var(--text-main); /* <--- MUDADO PARA BRANCO */
+    font-size: 15px;
+    transition: all 0.3s;
+    width: 100%;
+}
+.input-wrapper textarea {
+    resize: vertical;
+    min-height: 100px;
+    resize: none; /* Permite redimensionar em todas as direções */
+    scrollbar-width: none;
+}
+
+/* Efeito Glow Azul quando o campo é selecionado (Focus) */
+.input-wrapper input:focus,
+.input-wrapper textarea:focus {
+    outline: none;
+    background: linear-gradient(90deg, #184e68 0%, #082d46 100%);
+    color: #fff;
+    box-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+    border: 1px solid #00d2ff;
+}
+
+/* Prefixo do telefone (+55) */
+.phone-prefix {
+    background-color: var(--bg-dark);
+    color: #4a5568;
+    padding: 12px;
+    border-radius: 8px 0 0 8px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.phone-input {
+    border-radius: 0 8px 8px 0 !important;
+    margin-left: -12px;
+}
+
+/* Contador de caracteres */
+.char-count {
+    text-align: right;
+    font-size: 12px;
+    color: #a0aec0;
+    margin-top: 5px;
+}
+
+/* Botão de Enviar */
+.btn-enviar {
+    width: 100%;
+    padding: 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #0083b0, #00b4db);
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 180, 219, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-enviar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 180, 219, 0.6);
+}
+/* RODAPÉ */
+footer{
+    text-align:center;
+    padding:18px;
+    color:#555;
+}
+
+/* POPUP MODERNO */
+
+.popup{
+
+position:fixed;
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+display:none;
+
+justify-content:center;
+align-items:center;
+
+background:rgba(0,0,0,.7);
+backdrop-filter:blur(5px);
+
+z-index:9999;
+
+animation:fade .4s ease;
+
+}
+
+.popup-card{
+
+width:380px;
+
+padding:35px;
+
+border-radius:20px;
+
+background:linear-gradient(
+145deg,
+#1e2532,
+#141923
+);
+
+border:1px solid var(--cyan);
+
+text-align:center;
+
+box-shadow:
+0 0 20px rgba(0,229,255,.5),
+0 0 50px rgba(0,229,255,.2);
+
+animation:subir .5s ease;
+
+}
+
+.popup-icon{
+
+width:80px;
+height:80px;
+
+margin:auto;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+border-radius:50%;
+
+font-size:35px;
+
+background:rgba(0,229,255,.1);
+
+border:2px solid var(--cyan);
+
+color:var(--cyan);
+
+box-shadow:
+0 0 15px var(--cyan);
+
+margin-bottom:20px;
+
+}
+
+.popup-card h2{
+
+color:var(--cyan);
+margin-bottom:10px;
+
+}
+
+.popup-card p{
+
+color:var(--text-muted);
+line-height:1.5;
+
+}
+
+.popup-btn{
+
+margin-top:25px;
+
+padding:12px 35px;
+
+border:none;
+
+border-radius:12px;
+
+cursor:pointer;
+
+background:linear-gradient(
+90deg,
+#0083b0,
+#00b4db
+);
+
+color:white;
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+.popup-btn:hover{
+
+transform:translateY(-3px);
+
+box-shadow:
+0 0 20px rgba(0,229,255,.7);
+
+}
+
+@keyframes subir{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
